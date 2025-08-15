@@ -1,0 +1,18 @@
+# General
+python-dotenv
+
+# LangChain
+langchain
+langchain-community
+langchain-openai
+langchain-ollama
+langserve
+
+# OpenAI
+openai
+
+# Streamlit
+streamlit
+fastapi
+uvicorn
+sse_starlette
