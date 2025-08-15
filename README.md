@@ -11,6 +11,10 @@ A Streamlit-based web application that generates creative restaurant names and m
 - 🔄 Fallback to local Ollama LLM when OpenAI API key is not available
 - 🎨 Clean and intuitive Streamlit UI
 
+## Screenshot
+
+![Restaurant Menu Generator](imgs/restaurant_menu_generator.png)
+
 ## Prerequisites
 
 - Python 3.8+
